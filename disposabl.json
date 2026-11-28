@@ -1,6 +1,7 @@
 {
   "platforms": [
-    "ios"
+    "ios",
+    "android"
   ],
   "features": [],
   "appSlug": "ikigai-todo",
