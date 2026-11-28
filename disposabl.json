@@ -1,0 +1,8 @@
+{
+  "platforms": [
+    "ios"
+  ],
+  "features": [
+    "authentication"
+  ]
+}
