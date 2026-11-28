@@ -5,10 +5,6 @@
   "id": "dev.disposabl.app.aikigaitodo49d39188",
   "start_url": "/",
   "display": "standalone",
-  "env": [
-    "CONVEX_ORIGIN",
-    "CONVEX_SITE_ORIGIN"
-  ],
   "app": {
     "id": "dev.disposabl.app.aikigaitodo49d39188",
     "name": "Ikigai"
