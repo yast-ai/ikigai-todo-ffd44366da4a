@@ -4,5 +4,8 @@
   ],
   "features": [
     "authentication"
-  ]
+  ],
+  "appSlug": "ikigai-todo",
+  "apiOrigin": "https://ikigai-todo.disposabl.xyz",
+  "serviceOrigin": "https://www.disposabl.dev"
 }
