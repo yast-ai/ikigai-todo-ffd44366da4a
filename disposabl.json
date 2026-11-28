@@ -2,7 +2,5 @@
   "platforms": [
     "ios"
   ],
-  "features": [
-    "authentication"
-  ]
+  "features": []
 }

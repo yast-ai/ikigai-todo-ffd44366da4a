@@ -1,3 +1,11 @@
+# Ikigai / 生きがい
+
+An English and Japanese iOS to-do list. Add a small task, pick an intention (joy, growth, care, or presence), and use the matching prompt to reflect. You can edit, complete, reopen, filter, and delete tasks. Tasks stay in local SQLite storage; no account or network connection is needed to use the app. Switch languages from the task screen.
+
+From the repository root, run `bun scripts/exact.mjs verify` for the web reference checks or `bun scripts/exact.mjs verify ios` on macOS with an iOS simulator.
+
+---
+
 # Disposabl Exact
 
 Starter kit for building apps and agents with Exact and Convex.

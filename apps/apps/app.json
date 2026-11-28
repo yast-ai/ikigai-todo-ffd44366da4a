@@ -1,7 +1,7 @@
 {
   "$schema": ".exact/checkout/scripts/app.schema.json",
-  "name": "ikigai-todo",
-  "short_name": "ikigai-todo",
+  "name": "Ikigai",
+  "short_name": "Ikigai",
   "id": "dev.disposabl.app.aikigaitodo49d39188",
   "start_url": "/",
   "display": "standalone",
@@ -11,12 +11,12 @@
   ],
   "app": {
     "id": "dev.disposabl.app.aikigaitodo49d39188",
-    "name": "ikigai-todo"
+    "name": "Ikigai"
   },
   "variants": {
     "preview": {
       "idSuffix": ".preview",
-      "name": "ikigai-todo Preview"
+      "name": "Ikigai Preview"
     }
   },
   "host": {
