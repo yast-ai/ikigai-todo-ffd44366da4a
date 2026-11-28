@@ -1,6 +1,6 @@
 # Ikigai / 生きがい
 
-An English and Japanese to-do list for iOS and Android. Add a small task, pick an intention (joy, growth, care, or presence), and use the matching prompt to reflect. You can edit, complete, reopen, filter, and delete tasks. Tasks stay in local SQLite storage; no account or network connection is needed to use the app. Switch languages from the task screen.
+A to-do list in English, Japanese, Thai, and Arabic for iOS and Android. Add a small task, pick an intention (joy, growth, care, or presence), and use the matching prompt to reflect. You can edit, complete, reopen, filter, and delete tasks. Tasks stay in local SQLite storage; no account or network connection is needed to use the app. Switch languages from the task screen; your choice is saved and Arabic mirrors the layout.
 
 From the repository root, run `bun scripts/exact.mjs verify` for the web reference checks or `bun scripts/exact.mjs verify ios` on macOS with an iOS simulator.
 
@@ -113,7 +113,7 @@ See the [CLI](packages/cli/README.md) and [SDK](packages/sdk/README.md) for usag
 
 ### Translations
 
-Exact follows the browser or device language at launch and falls back to English. The language picker can override it locally and can return to the device language. Arabic inherits Exact's right-to-left layout.
+Exact follows the browser or device language at launch and falls back to English. The language picker can override it locally. Arabic inherits Exact's right-to-left layout.
 
 Put app-authored copy in `apps/apps/strings/<locale>.json` and render it with `t("key")`. Write placeholders as `{name}` in the catalog and supply them with `t("key", name=value)`. Exact also accepts the MessageFormat 2 spelling `{$name}`. Pass error codes from the data module and map them to literal translation keys in `authErrorText` in Contract. Add a mapping there when an auth code needs its own message.
 

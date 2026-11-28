@@ -111,7 +111,7 @@ component Ikigai
         if e.name == "home"
           column navigationKey=`${e.id}` navigationScroll="content" position="absolute" inset=0 display="flex" flex-direction="column" padding-left="var(--exact-safe-area-inset-left)" padding-right="var(--exact-safe-area-inset-right)"
             header display="flex" align-items="center" gap=8 padding="8px 16px"
-              text t("name") role="heading" aria-level=1 flex=1
+              text t("name") role="heading" aria-level=1 flex=1 text-align="start"
               button press=openNew aria-label=t("add") testId="add"
                 image "symbol:add"
             scroll id="content" flex=1 min-height=0 padding=16
@@ -146,7 +146,7 @@ component Ikigai
                       row class=TaskCard align-items="center"
                         input type="checkbox" checked=item.done change=toggle(item.id) disabled=busy aria-label=t("check", title=item.title) testId=`check-${item.id}`
                         column flex=1 min-width=0 gap=3
-                          text item.title testId=`task-${item.id}`
+                          text item.title text-align="start" overflow-wrap="break-word" testId=`task-${item.id}`
                           text pillarName(item.pillar) font="-exact-footnote" color="-exact-secondary-label"
                         button press=editTask(item.id, item.title, item.pillar) disabled=busy aria-label=t("editNamed", title=item.title) testId=`edit-${item.id}`
                           image "symbol:pencil"
@@ -162,14 +162,14 @@ component Ikigai
             header display="flex" align-items="center" gap=10 padding="8px 16px"
               button id="back" press=back aria-label=t("cancel")
                 image "symbol:close"
-              text (id == "" ? t("add") : t("edit")) role="heading" flex=1
+              text (id == "" ? t("add") : t("edit")) role="heading" flex=1 text-align="start"
               button press=save buttonStyle="bordered-prominent" disabled=(busy or title.trim() == "") aria-label=t("save") testId="save"
                 image "symbol:checkmark"
             scroll id="editor-content" flex=1 min-height=0 padding=16
               column gap=16 width="100%" max-width="34rem" margin-left="auto" margin-right="auto"
                 column gap=6
                   text t("title") font="-exact-headline"
-                  input id="title" value=title input=editTitle placeholder=t("placeholder") aria-label=t("title") maxlength=140 submit=save testId="title"
+                  input id="title" text-align="start" value=title input=editTitle placeholder=t("placeholder") aria-label=t("title") maxlength=140 submit=save testId="title"
                 column gap=6
                   text t("pillar") font="-exact-headline"
                   select value=pillar change=choosePillar aria-label=t("pillar") testId="pillar"

@@ -40,3 +40,34 @@ test "Edit a task and confirm deletion"
   clock data
   expect tree missing "task-1"
   expect tree has "empty-add"
+
+test "Keep an existing task and Thai or Arabic preferences across reloads"
+  clock data
+  type "language" "th"
+  clock settle
+  expect text "empty" == "มีเรื่องเล็ก ๆ อะไรที่คุณอยากหาเวลาทำบ้าง?"
+  type "language" "en"
+  clock settle
+  tap "add"
+  clock settle
+  type "title" "อ่านหนังสือ"
+  tap "save"
+  clock data
+  clock settle
+  type "language" "th"
+  clock settle
+  expect text "language" == "th"
+  reload
+  clock data
+  expect text "language" == "th"
+  expect text "task-1" == "อ่านหนังสือ"
+  type "language" "ar"
+  clock settle
+  expect text "task-1" == "อ่านหนังสือ"
+  tap "edit-1"
+  clock settle
+  expect text "prompt" == "ما الذي تستمتع بفعله حتى لو لم يرَ أحد النتيجة؟"
+  reload
+  clock data
+  expect state locale.resolvedLocale == "ar"
+  expect state tasks.0 .title == "อ่านหนังสือ"
