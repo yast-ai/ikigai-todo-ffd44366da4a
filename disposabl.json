@@ -2,5 +2,8 @@
   "platforms": [
     "ios"
   ],
-  "features": []
+  "features": [],
+  "appSlug": "ikigai-todo",
+  "serviceOrigin": "https://www.disposabl.dev",
+  "apiOrigin": "https://ikigai-todo.disposabl.xyz"
 }
